@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "216218876456",
+    "project_id": "simmer-3714b",
+    "storage_bucket": "simmer-3714b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:216218876456:android:ecbf83c67e14c3c9fb931d",
+        "android_client_info": {
+          "package_name": "com.alixmontesinos.app_simmer"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAkpiQyrRDIkRX36nJqvRUY2K6WUbnlztI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
